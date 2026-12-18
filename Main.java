@@ -5,10 +5,10 @@ import javax.swing.SwingUtilities;
  *
  * Files:
  *   Player.java            -> the data
- *   PlayerLinkedList.java  -> custom Linked List (Mazen)
- *   ActionStack.java + Action.java -> custom Stack for change log / Undo (Mohamed)
- *   PendingQueue.java      -> custom Queue for pending buy requests (Mohamed)
- *   Sorter.java            -> Insertion Sort + Merge Sort (Youssef)
+ *   PlayerLinkedList.java  -> custom Linked List 
+ *   ActionStack.java + Action.java -> custom Stack for change log / Undo 
+ *   PendingQueue.java      -> custom Queue for pending buy requests 
+ *   Sorter.java            -> Insertion Sort + Merge Sort 
  *   GameManager.java       -> all the game logic (no GUI code)
  *   Theme.java, PitchPanel.java, ComparePanel.java, MainFrame.java -> the GUI
  *   Main.java              -> starts the application
