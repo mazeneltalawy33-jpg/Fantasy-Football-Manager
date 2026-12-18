@@ -97,7 +97,7 @@ class GameManager {
         lastInfo = "Bought " + p.name + ". Budget left: " + f1(remaining()) + "M";
     }
 
-    // ---------------------------------------------------------------- players (Mazen)
+    // ---------------------------------------------------------------- players 
 
     /** Adds a new player to the game. */
     String addPlayer(String name, String teamName, String pos, int points, double price) {
@@ -161,7 +161,7 @@ class GameManager {
         return result;
     }
 
-    // ---------------------------------------------------------------- team + queue (Mohamed)
+    // ---------------------------------------------------------------- team + queue 
 
     /** Adds a player to the pending queue (waits for approval). */
     String requestBuy(int id) {
