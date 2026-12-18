@@ -1,0 +1,45 @@
+META;1;4-3-3;33;32;34;65;65
+P;1;Alisson;Liverpool;GK;71;5.5;9
+P;2;Raya;Arsenal;GK;66;5.5;0
+P;3;Ederson;Man City;GK;60;5.5;2
+P;4;Courtois;Real Madrid;GK;65;6.0;10
+P;5;Van Dijk;Liverpool;DEF;79;6.5;9
+P;6;Saliba;Arsenal;DEF;73;6.0;1
+P;7;Gvardiol;Man City;DEF;71;6.0;11
+P;8;Dias;Man City;DEF;66;5.5;10
+P;9;Hakimi;PSG;DEF;66;6.5;0
+P;10;Rudiger;Real Madrid;DEF;58;5.0;6
+P;11;Davies;Bayern;DEF;55;5.0;7
+P;12;Trent;Real Madrid;DEF;76;7.0;8
+P;13;Cucurella;Chelsea;DEF;50;4.5;0
+P;14;Salah;Liverpool;FWD;128;13.0;8
+P;15;Odegaard;Arsenal;MID;84;8.5;4
+P;16;Saka;Arsenal;MID;108;10.0;8
+P;17;Bellingham;Real Madrid;MID;97;10.0;2
+P;18;Foden;Man City;MID;95;9.0;10
+P;19;Rodri;Man City;MID;79;7.0;5
+P;20;Musiala;Bayern;MID;98;9.5;10
+P;21;Pedri;Barcelona;MID;66;7.0;0
+P;22;Kimmich;Bayern;MID;73;6.5;9
+P;23;Palmer;Chelsea;MID;110;10.5;12
+P;24;Haaland;Man City;FWD;133;14.0;3
+P;25;Mbappe;Real Madrid;FWD;130;13.5;5
+P;26;Kane;Bayern;FWD;130;12.5;12
+P;27;Vinicius;Real Madrid;FWD;113;12.0;3
+P;28;Lewandowski;Barcelona;FWD;93;9.0;8
+P;29;Marmoush;Man City;FWD;83;8.0;8
+P;30;Osimhen;Galatasaray;FWD;81;8.0;1
+P;31;Isak;Liverpool;FWD;99;9.5;9
+P;32;L.Messi;Inter Miami;FWD;161;15.0;6
+P;33;C.Ronaldo;Al-Nasr;FWD;164;15.5;4
+T;4
+T;11
+T;5
+T;10
+T;13
+T;21
+T;22
+T;17
+T;32
+T;33
+T;14
